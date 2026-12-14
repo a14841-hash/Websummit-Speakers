@@ -51,7 +51,7 @@ Empresa
 🚀 Como executar o projeto
 Clonar o repositório:
 bash
-git clone https://github.com/TEU-UTILIZADOR/TEU-REPOSITORIO.git
+
 
 Entrar na pasta do projeto:
 bash
